@@ -1,27 +1,12 @@
-<?php
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>PHP基礎</title>
+</head>
+<body>
 
-/*----------------------------------------------------------------------------------------
- * Copyright (c) Microsoft Corporation. All rights reserved.
- * Licensed under the MIT License. See LICENSE in the project root for license information.
- *---------------------------------------------------------------------------------------*/
+<a href="input.html">アンケート回答</a>
 
-function sayHello($name) {
-	echo "Hello $name!";
-}
-
-?>
-
-<html>
-	<head>
-		<title>Visual Studio Code Remote :: PHP</title>
-	</head>
-	<body>
-		<?php 
-		
-		sayHello('remote world');
-			
-		phpinfo(); 
-			
-		?>
-	</body>
+</body>
 </html>
